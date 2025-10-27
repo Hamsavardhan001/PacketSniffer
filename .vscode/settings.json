@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\hamsu\\Downloads\\mysql-connector-j-9.4.0\\mysql-connector-j-9.4.0\\mysql-connector-j-9.4.0.jar",
+        "c:\\Users\\hamsu\\Downloads\\AppPoster\\jfreechart-1.0.19\\jfreechart-1.0.19\\lib\\jfreechart-1.0.19.jar",
+        "c:\\Users\\hamsu\\Downloads\\AppPoster\\xchart-3.8.8\\xchart-3.8.8\\xchart-3.8.8.jar",
+        "c:\\Users\\hamsu\\Downloads\\xchart-3.8.8.jar"
+    ]
+}
